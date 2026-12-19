@@ -1,0 +1,32 @@
+{
+  "note": "FICTIONAL demo seed data. Demo-only passwords, hashed with scrypt when seeded. Never use in production.",
+  "users": [
+    {
+      "name": "Demo Admin",
+      "email": "admin@demo.clinic",
+      "password": "admin12345",
+      "role": "admin"
+    },
+    {
+      "name": "Dr. Demo Rao",
+      "email": "doctor@demo.clinic",
+      "password": "doctor12345",
+      "role": "doctor",
+      "specialty": "General Medicine"
+    },
+    {
+      "name": "Dr. Demo Iyer",
+      "email": "doctor2@demo.clinic",
+      "password": "doctor12345",
+      "role": "doctor",
+      "specialty": "Pediatrics"
+    },
+    {
+      "name": "Demo Patient",
+      "email": "patient@demo.clinic",
+      "password": "patient12345",
+      "role": "patient"
+    }
+  ],
+  "appointments": []
+}

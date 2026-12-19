@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clinic Appointment System</title><link rel="stylesheet" href="/styles.css"></head>
+<body><header><h1>🏥 Clinic Appointments</h1><p id="who">Not signed in</p></header>
+<main>
+<section class="card" id="authCard"><h2>Sign in / Register</h2>
+ <label>Name (register only)<input id="name" autocomplete="name"></label>
+ <label>Email<input id="email" type="email" value="patient@demo.clinic" autocomplete="email"></label>
+ <label>Password<input id="password" type="password" value="patient12345" autocomplete="current-password"></label>
+ <div class="row"><button id="loginBtn">Log in</button><button id="registerBtn" class="secondary">Register</button>
+ <button id="logoutBtn" class="secondary" hidden>Log out</button></div>
+ <p class="hint">Demo-only accounts: patient@demo.clinic / patient12345 · doctor@demo.clinic / doctor12345 · admin@demo.clinic / admin12345</p></section>
+<section class="card"><h2>Book an appointment</h2>
+ <label>Doctor<select id="doctor"></select></label>
+ <div class="row"><label>Date<input id="date" type="date"></label>
+ <label>Time<input id="time" type="time" value="10:00"></label></div>
+ <label>Reason<input id="reason" placeholder="e.g. General checkup"></label>
+ <button id="bookBtn">Book appointment</button></section>
+<section class="card"><h2>My appointments</h2><button id="refreshBtn" class="secondary">Refresh</button>
+ <ul id="list"></ul></section>
+<p id="msg" role="status" aria-live="polite"></p>
+</main><script src="/app.js"></script></body></html>
